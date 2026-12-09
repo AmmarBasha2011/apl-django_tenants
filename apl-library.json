@@ -1,20 +1,20 @@
 {
-  "name": "django_tenants",
-  "package": "django-tenants",
-  "version": "1.0.0",
-  "title": "مكتبة django_tenants — مكتبة django_tenants للغة APL للغة APL",
-  "description": "مكتبة django_tenants للغة APL. كلمات عربية للغة APL تلف حزمة django_tenants.",
-  "entry": "django_tenants_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-tenants"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_tenants"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_tenants"
+ "name": "django_tenants",
+ "package": "django-tenants",
+ "version": "1.0.0",
+ "title": "مكتبة django_tenants للغة APL",
+ "description": "مكتبة django_tenants للغة APL. كلمات عربية للغة APL تلف حزمة django_tenants.",
+ "entry": "django_tenants_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-tenants"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_tenants"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_tenants"
 }
